@@ -1,4 +1,8 @@
-## Hi there 👋
+## dear lumi
+
+im genuinely so disgusted with you. seriously, who the fuck uses MINORS for their money. also who the hell shows someone whos most likely a minor your s/h scars when you dont even know them irl. your a grown ass person and your telling others to kill themselves, grooming them, etc. I dont care if your not like that anymore dont fucking interact with me. 
+
+erinotfound signing off
 
 <!--
 **EriNotfound/Erinotfound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
